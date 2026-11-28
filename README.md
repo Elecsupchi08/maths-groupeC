@@ -4,6 +4,7 @@ Corrections des exercices de référence (et parfois des questions de cours) des
 ### Quelques notes:
 * Les remarques introduites par "_Remarque:_" sont écrites à la correction par mes soins.
 * Les corrections contiennent parfois (souvent) des coquilles, qui sont globalement juste des petites fautes de frappe/d'inattention qui n'invalident pas le raisonnement global des démonstrations (je l'espère), mais s'il vous semble qu'une erreur est réellement problématique ou vous empêche de comprendre la preuve, n'hésitez pas à me contacter (discord: `@elecsupchi`).
+* Vous pourrez par ailleurs constater une grande amélioration (je l'espère) du style des documents à partir de la semaine 12, cela étant dû à ma migration de l'écriture des corrections du LaTeX vers le Typst
 
 ### Calendrier des semaines :
 
