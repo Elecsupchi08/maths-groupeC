@@ -19,3 +19,6 @@ Corrections des exercices de référence (et parfois des questions de cours) des
 * [Semaine 10](/S10.pdf) : Suites et séries de fonctions
 * Semaine 11 : Semaine de régulation
 * [Semaine 12](/S12.pdf) : Séries entières
+* [Semaine 13](/S13.pdf) : Intégration
+* [Semaine 14](/S14.pdf) : Variables aléatoires
+* Semaine 15 : Semaine de régulation
