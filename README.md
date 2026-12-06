@@ -1,4 +1,4 @@
-# Maths MPI 2026 - Groupe C
+# Maths MPI Faidherbe 2026 - Groupe C
 Corrections des exercices de référence (et parfois des questions de cours) des programmes de colles groupe C, année 2026-2027.
 
 ### Quelques notes:
